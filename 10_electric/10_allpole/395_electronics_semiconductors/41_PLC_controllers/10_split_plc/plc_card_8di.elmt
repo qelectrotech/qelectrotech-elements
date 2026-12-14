@@ -1,0 +1,58 @@
+<definition version="0.100.0" type="element" link_type="master" width="40" height="100" hotspot_x="20" hotspot_y="50">
+    <uuid uuid="{718ffa88-cec5-4d21-8f29-57279a4209d2}"/>
+    <names>
+        <name lang="en">PLC card, 8 digital inputs</name>
+        <name lang="fr">Carte API, 8 entrées TOR</name>
+        <name lang="de">SPS-Karte, 8 digitale Eingänge</name>
+        <name lang="es">Tarjeta PLC, 8 entradas digitales</name>
+        <name lang="it">Scheda PLC, 8 ingressi digitali</name>
+        <name lang="nl">PLC-kaart, 8 digitale ingangen</name>
+        <name lang="pl">Karta PLC, 8 wejść cyfrowych</name>
+        <name lang="pt">Cartão PLC, 8 entradas digitais</name>
+        <name lang="cs">Karta PLC, 8 digitálních vstupů</name>
+    </names>
+    <kindInformations>
+        <kindInformation name="type">plc</kindInformation>
+        <kindInformation name="max_slaves">-1</kindInformation>
+        <plcMasterData rowHeight="9.00">
+            <breakPositions/>
+            <columnWidths><column index="1" width="34.00"/><column index="2" width="74.00"/><column index="4" width="68.00"/></columnWidths>
+            <columnVisibility><column index="0" visible="false"/><column index="1" visible="true"/><column index="2" visible="true"/><column index="3" visible="false"/><column index="4" visible="true"/></columnVisibility>
+            <headerFont family="Liberation Sans" size="6" bold="true"/>
+            <cellFont family="Liberation Sans" size="6" bold="false"/>
+            <plcIOs>
+                <plcIO type="entree_digitale" address="I0.0" functionText="" comment="" crossRef="" terminalCount="1"><terminal>1</terminal></plcIO>
+                <plcIO type="entree_digitale" address="I0.1" functionText="" comment="" crossRef="" terminalCount="1"><terminal>2</terminal></plcIO>
+                <plcIO type="entree_digitale" address="I0.2" functionText="" comment="" crossRef="" terminalCount="1"><terminal>3</terminal></plcIO>
+                <plcIO type="entree_digitale" address="I0.3" functionText="" comment="" crossRef="" terminalCount="1"><terminal>4</terminal></plcIO>
+                <plcIO type="entree_digitale" address="I0.4" functionText="" comment="" crossRef="" terminalCount="1"><terminal>5</terminal></plcIO>
+                <plcIO type="entree_digitale" address="I0.5" functionText="" comment="" crossRef="" terminalCount="1"><terminal>6</terminal></plcIO>
+                <plcIO type="entree_digitale" address="I0.6" functionText="" comment="" crossRef="" terminalCount="1"><terminal>7</terminal></plcIO>
+                <plcIO type="entree_digitale" address="I0.7" functionText="" comment="" crossRef="" terminalCount="1"><terminal>8</terminal></plcIO>
+            </plcIOs>
+        </plcMasterData>
+    </kindInformations>
+    <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <rect x="-20" y="-40" width="40" height="90" rx="0" ry="0" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black"/>
+        <line x1="-10" y1="-50" x2="-10" y2="-40" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black"/>
+        <line x1="10" y1="-50" x2="10" y2="-40" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black"/>
+        <dynamic_text x="-18" y="-38" z="1" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{20c1988c-2ec5-4d69-8a93-18f8d9643d3f}" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular">
+            <text>PLC</text>
+        </dynamic_text>
+        <dynamic_text x="-36" y="-56" z="2" text_width="-1" Halignment="AlignRight" Valignment="AlignBottom" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{959aebba-f3c2-4619-b183-50ad02abb791}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <dynamic_text x="-8" y="-49" z="3" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{59ff0e7c-3d71-4ecb-9950-a3b8fb9ec580}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular">
+            <text>L+</text>
+        </dynamic_text>
+        <dynamic_text x="12" y="-49" z="3" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{5245c524-59e1-42d3-b09d-65e6cffcd13f}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular">
+            <text>M</text>
+        </dynamic_text>
+        <plc_table x="26" y="-40"/>
+        <terminal uuid="{03b41e51-54e7-434e-9f53-e8edac064bb2}" name="L+" x="-10" y="-50" orientation="n" type="Generic"/>
+        <terminal uuid="{f0eacc7b-fcbf-4805-9ece-149cc662ecc0}" name="M" x="10" y="-50" orientation="n" type="Generic"/>
+    </description>
+</definition>

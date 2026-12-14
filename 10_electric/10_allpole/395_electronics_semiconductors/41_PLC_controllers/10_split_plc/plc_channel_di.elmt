@@ -1,0 +1,42 @@
+<definition version="0.100.0" type="element" link_type="slave" width="40" height="40" hotspot_x="20" hotspot_y="20">
+    <uuid uuid="{f688b8f3-d09e-4fd8-8c0d-eba57f71afde}"/>
+    <names>
+        <name lang="en">PLC channel, digital input</name>
+        <name lang="fr">Voie API, entrée TOR</name>
+        <name lang="de">SPS-Kanal, digitaler Eingang</name>
+        <name lang="es">Canal PLC, entrada digital</name>
+        <name lang="it">Canale PLC, ingresso digitale</name>
+        <name lang="nl">PLC-kanaal, digitale ingang</name>
+        <name lang="pl">Kanał PLC, wejście cyfrowe</name>
+        <name lang="pt">Canal PLC, entrada digital</name>
+        <name lang="cs">Kanál PLC, digitální vstup</name>
+    </names>
+    <kindInformations>
+        <kindInformation name="type">plc</kindInformation>
+        <kindInformation name="state">Other</kindInformation>
+        <kindInformation name="number">1</kindInformation>
+    </kindInformations>
+    <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <rect x="-15" y="-10" width="30" height="20" rx="0" ry="0" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black"/>
+        <dynamic_text x="-15" y="-6" z="2" text_width="30" Halignment="AlignHCenter" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="CompositeText" uuid="{e05971cd-27e6-4f4d-b647-039b66aec52e}" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular">
+            <text></text>
+            <composite_text>%{plc_address}</composite_text>
+        </dynamic_text>
+        <dynamic_text x="-21" y="-6" z="3" text_width="-1" Halignment="AlignRight" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{2f498a45-f480-460e-8784-8b7a9629b24b}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <dynamic_text x="19" y="-10" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="CompositeText" uuid="{34f2939a-a084-420f-b293-96678d841720}" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular">
+            <text></text>
+            <composite_text>%{plc_function}</composite_text>
+        </dynamic_text>
+        <line x1="0" y1="-20" x2="0" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black"/>
+        <dynamic_text x="2" y="-20" z="6" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="CompositeText" uuid="{e21ad73d-47b4-47db-9890-05ccfa68bb06}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular">
+            <text></text>
+            <composite_text>%{plc_t1}</composite_text>
+        </dynamic_text>
+        <terminal uuid="{84d73e76-9332-4bd4-82ef-1375f0e0484c}" name="1" x="0" y="-20" orientation="n" type="Generic"/>
+    </description>
+</definition>
