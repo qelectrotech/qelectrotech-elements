@@ -1,0 +1,54 @@
+<definition version="0.100.0" type="element" link_type="master" width="40" height="60" hotspot_x="20" hotspot_y="50">
+    <uuid uuid="{ed88cfb4-5d5f-4177-9b5c-113bdd401957}"/>
+    <names>
+        <name lang="en">PLC card, 4 analogue outputs</name>
+        <name lang="fr">Carte API, 4 sorties analogiques</name>
+        <name lang="de">SPS-Karte, 4 analoge Ausgänge</name>
+        <name lang="es">Tarjeta PLC, 4 salidas analógicas</name>
+        <name lang="it">Scheda PLC, 4 uscite analogiche</name>
+        <name lang="nl">PLC-kaart, 4 analoge uitgangen</name>
+        <name lang="pl">Karta PLC, 4 wyjścia analogowe</name>
+        <name lang="pt">Cartão PLC, 4 saídas analógicas</name>
+        <name lang="cs">Karta PLC, 4 analogové výstupy</name>
+    </names>
+    <kindInformations>
+        <kindInformation name="type">plc</kindInformation>
+        <kindInformation name="max_slaves">-1</kindInformation>
+        <plcMasterData rowHeight="9.00">
+            <breakPositions/>
+            <columnWidths><column index="1" width="34.00"/><column index="2" width="74.00"/><column index="4" width="68.00"/></columnWidths>
+            <columnVisibility><column index="0" visible="false"/><column index="1" visible="true"/><column index="2" visible="true"/><column index="3" visible="false"/><column index="4" visible="true"/></columnVisibility>
+            <headerFont family="Liberation Sans" size="6" bold="true"/>
+            <cellFont family="Liberation Sans" size="6" bold="false"/>
+            <plcIOs>
+                <plcIO type="sortie_analogique" address="QW0" functionText="" comment="" crossRef="" terminalCount="2"><terminal>1</terminal><terminal>2</terminal></plcIO>
+                <plcIO type="sortie_analogique" address="QW2" functionText="" comment="" crossRef="" terminalCount="2"><terminal>3</terminal><terminal>4</terminal></plcIO>
+                <plcIO type="sortie_analogique" address="QW4" functionText="" comment="" crossRef="" terminalCount="2"><terminal>5</terminal><terminal>6</terminal></plcIO>
+                <plcIO type="sortie_analogique" address="QW6" functionText="" comment="" crossRef="" terminalCount="2"><terminal>7</terminal><terminal>8</terminal></plcIO>
+            </plcIOs>
+        </plcMasterData>
+    </kindInformations>
+    <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <rect x="-20" y="-40" width="40" height="50" rx="0" ry="0" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black"/>
+        <line x1="-10" y1="-50" x2="-10" y2="-40" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black"/>
+        <line x1="10" y1="-50" x2="10" y2="-40" end1="none" end2="none" length1="1.5" length2="1.5" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black"/>
+        <dynamic_text x="-18" y="-38" z="1" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{2dca755b-4702-45c1-9a3b-7c17200ee96c}" font="Liberation Sans,6,-1,5,50,0,0,0,0,0,Regular">
+            <text>PLC</text>
+        </dynamic_text>
+        <dynamic_text x="-36" y="-56" z="2" text_width="-1" Halignment="AlignRight" Valignment="AlignBottom" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{6c211b67-031a-4d7e-9cbb-91234034b428}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <dynamic_text x="-8" y="-49" z="3" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{b8d78928-ac53-47c9-aa2e-2db35844ebcc}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular">
+            <text>L+</text>
+        </dynamic_text>
+        <dynamic_text x="12" y="-49" z="3" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{5c3a884c-8b91-465f-863e-51a4c979efa0}" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular">
+            <text>M</text>
+        </dynamic_text>
+        <plc_table x="26" y="-40"/>
+        <terminal uuid="{78f391ef-57a2-48d9-8538-0cef2254f690}" name="L+" x="-10" y="-50" orientation="n" type="Generic"/>
+        <terminal uuid="{4ee8afde-ce8e-4b1b-bf99-e1641c7b0f4a}" name="M" x="10" y="-50" orientation="n" type="Generic"/>
+    </description>
+</definition>
