@@ -1,0 +1,39 @@
+<definition version="0.100.0" type="element" link_type="slave" width="40" height="80" hotspot_x="30" hotspot_y="40">
+    <uuid uuid="{efeb636d-f18f-5d3f-8b05-36e5c56cd7c1}"/>
+    <names>
+        <name lang="de">Öffner, anzugsverzögert</name>
+        <name lang="en">Timer contact, NC, on-delay</name>
+        <name lang="fr">Contact temporisé à l'ouverture (NF), temporisation travail</name>
+    </names>
+    <kindInformations>
+        <kindInformation name="type">delayOn</kindInformation>
+        <kindInformation name="state">NC</kindInformation>
+        <kindInformation name="number">1</kindInformation>
+    </kindInformations>
+    <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <line x1="0" y1="-30" x2="0" y2="-9" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="0" y1="-9" x2="7" y2="-9" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <polygon x1="6" y1="-12" x2="0" y2="10" x3="0" y3="30" closed="false" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black"/>
+        <dynamic_text x="-2" y="-33" z="1" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{b1cc8df7-7f14-59e6-b1d8-82e3a184ce05}" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular">
+            <text>15</text>
+        </dynamic_text>
+        <dynamic_text x="-2" y="20" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{76509889-50f3-5e98-91e6-1f6844b65608}" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular">
+            <text>16</text>
+        </dynamic_text>
+        <arc x="-20" y="-4" width="8" height="8" start="90" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+        <line x1="-19.9" y1="-1" x2="2.38" y2="-1" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false"/>
+        <line x1="-19.9" y1="1" x2="3.08" y2="1" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:thin;filling:none;color:black" antialias="false"/>
+        <dynamic_text x="-28" y="-28" z="3" text_width="-1" Halignment="AlignRight" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{edd21448-99a0-5c1a-abca-885dcc9b006a}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <dynamic_text x="-30" y="7" z="4" text_width="-1" Halignment="AlignRight" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{e98492f8-f5c0-582f-94fc-9808e3e75a0c}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular">
+            <text></text>
+            <info_name>function</info_name>
+        </dynamic_text>
+        <terminal uuid="{ee4f6ef2-06b4-5c5c-a00d-ae707b4f046d}" name="15" x="0" y="-30" orientation="n" type="Generic"/>
+        <terminal uuid="{38225f55-b253-5ad5-b335-6c4fef88b6ad}" name="16" x="0" y="30" orientation="s" type="Generic"/>
+    </description>
+</definition>

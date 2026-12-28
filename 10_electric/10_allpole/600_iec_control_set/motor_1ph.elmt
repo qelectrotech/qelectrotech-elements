@@ -1,0 +1,38 @@
+<definition version="0.100.0" type="element" link_type="simple" width="70" height="80" hotspot_x="30" hotspot_y="40">
+    <uuid uuid="{c76525d8-7d62-5b68-b948-e58544a0551f}"/>
+    <names>
+        <name lang="de">Motor, einphasig</name>
+        <name lang="en">Motor, single-phase</name>
+        <name lang="fr">Moteur monophasé</name>
+    </names>
+    <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <ellipse x="-20" y="-20" width="40" height="40" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+        <text text="M" x="-6.7" y="1" rotation="0" font="Liberation Sans,12,-1,5,50,0,0,0,0,0,Regular" color="#000000"/>
+        <text text="1~" x="-6.2" y="13" rotation="0" font="Liberation Sans,8,-1,5,50,0,0,0,0,0,Regular" color="#000000"/>
+        <line x1="0" y1="-30" x2="0" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="0" y1="20" x2="0" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="20" y1="0" x2="30" y2="0" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <dynamic_text x="-2" y="-33" z="1" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{b2b70635-3513-5715-81fc-29f1d1e1734d}" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular">
+            <text>U1</text>
+        </dynamic_text>
+        <dynamic_text x="-2" y="20" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{af26dc2e-4e4c-5eda-8eaf-c71818c49898}" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular">
+            <text>U2</text>
+        </dynamic_text>
+        <dynamic_text x="19" y="-14" z="3" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{54cd2416-7b42-52d1-ab45-28fff72af0c4}" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular">
+            <text>PE</text>
+        </dynamic_text>
+        <dynamic_text x="-28" y="-19" z="4" text_width="-1" Halignment="AlignRight" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{e51e758c-f570-5c7d-86d4-5b2dcbb8c1c3}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <dynamic_text x="-30" y="-4" z="5" text_width="-1" Halignment="AlignRight" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{84d115d9-136c-545e-afa5-f2cd071ad88b}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular">
+            <text></text>
+            <info_name>function</info_name>
+        </dynamic_text>
+        <terminal uuid="{c72078a3-9cf5-50ca-a163-a9e584943ad4}" name="U1" x="0" y="-30" orientation="n" type="Generic"/>
+        <terminal uuid="{768efe98-7008-5119-9853-ef5c752c6c16}" name="U2" x="0" y="30" orientation="s" type="Generic"/>
+        <terminal uuid="{fd27dbb1-d016-5b6c-b157-d1f9174aff7e}" name="PE" x="30" y="0" orientation="e" type="Generic"/>
+    </description>
+</definition>

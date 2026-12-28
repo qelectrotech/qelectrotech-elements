@@ -1,0 +1,33 @@
+<definition version="0.100.0" type="element" link_type="simple" width="40" height="80" hotspot_x="20" hotspot_y="40">
+    <uuid uuid="{41fe6f96-00b3-5ab9-be21-d95b15da2731}"/>
+    <names>
+        <name lang="de">Meldeleuchte</name>
+        <name lang="en">Indicator lamp</name>
+        <name lang="fr">Lampe de signalisation</name>
+    </names>
+    <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <ellipse x="-10" y="-10" width="20" height="20" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+        <line x1="-7.07" y1="-7.07" x2="7.07" y2="7.07" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+        <line x1="-7.07" y1="7.07" x2="7.07" y2="-7.07" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+        <line x1="0" y1="-30" x2="0" y2="-10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <line x1="0" y1="10" x2="0" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <dynamic_text x="-2" y="-33" z="1" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{fe05fe83-0ab8-5a88-b023-b1180ec89a1e}" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular">
+            <text>X1</text>
+        </dynamic_text>
+        <dynamic_text x="-2" y="20" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{b46c6c2b-7867-5a31-95ea-809f7e953984}" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular">
+            <text>X2</text>
+        </dynamic_text>
+        <dynamic_text x="-18" y="-19" z="3" text_width="-1" Halignment="AlignRight" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{9794881e-7c5e-5252-b25f-6c44d5b00d0b}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <dynamic_text x="-20" y="-4" z="4" text_width="-1" Halignment="AlignRight" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{3d06d604-5eeb-5750-975c-c399b7450e49}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular">
+            <text></text>
+            <info_name>function</info_name>
+        </dynamic_text>
+        <terminal uuid="{9c722855-abdf-54ff-82de-df35143e2228}" name="X1" x="0" y="-30" orientation="n" type="Generic"/>
+        <terminal uuid="{9b0ecd1d-ccb3-5794-b2e7-c72a89dd76b1}" name="X2" x="0" y="30" orientation="s" type="Generic"/>
+    </description>
+</definition>

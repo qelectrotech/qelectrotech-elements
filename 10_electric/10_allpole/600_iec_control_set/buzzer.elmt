@@ -1,0 +1,32 @@
+<definition version="0.100.0" type="element" link_type="simple" width="40" height="80" hotspot_x="10" hotspot_y="40">
+    <uuid uuid="{884c7503-d366-5b52-a4ac-65a939652dc8}"/>
+    <names>
+        <name lang="de">Summer</name>
+        <name lang="en">Buzzer</name>
+        <name lang="fr">Ronfleur</name>
+    </names>
+    <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <arc x="10" y="-10" width="20" height="20" start="90" angle="180" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+        <line x1="20" y1="-10" x2="20" y2="10" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <polygon x1="0" y1="-30" x2="0" y2="-5" x3="11.34" y3="-5" closed="false" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black"/>
+        <polygon x1="0" y1="30" x2="0" y2="5" x3="11.34" y3="5" closed="false" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black"/>
+        <dynamic_text x="-2" y="-33" z="1" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{4a66fda8-db02-5e7f-821d-af4a5535f95b}" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular">
+            <text>X1</text>
+        </dynamic_text>
+        <dynamic_text x="-2" y="20" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{2498959d-9aca-54d0-93eb-5fe3ca2e4bb6}" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular">
+            <text>X2</text>
+        </dynamic_text>
+        <dynamic_text x="-8" y="-19" z="3" text_width="-1" Halignment="AlignRight" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{81808c88-c464-59e4-95ea-acf0f7cacf5e}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <dynamic_text x="-10" y="-4" z="4" text_width="-1" Halignment="AlignRight" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{2d5a6b63-5bf6-539b-b1be-d3eccdc5682d}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular">
+            <text></text>
+            <info_name>function</info_name>
+        </dynamic_text>
+        <terminal uuid="{28051d39-54e9-5b64-acbb-7a6ef13054a9}" name="X1" x="0" y="-30" orientation="n" type="Generic"/>
+        <terminal uuid="{26246c6c-1c16-5a5b-9953-ddbadf48f2e1}" name="X2" x="0" y="30" orientation="s" type="Generic"/>
+    </description>
+</definition>

@@ -1,0 +1,43 @@
+<definition version="0.100.0" type="element" link_type="simple" width="60" height="80" hotspot_x="30" hotspot_y="40">
+    <uuid uuid="{66d6f520-dbb5-5473-8a33-57983e25fbe6}"/>
+    <names>
+        <name lang="de">Motor, dreiphasig</name>
+        <name lang="en">Motor, three-phase</name>
+        <name lang="fr">Moteur triphasé</name>
+    </names>
+    <informations>Author: The QElectroTech team
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <ellipse x="-20" y="-20" width="40" height="40" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="true"/>
+        <text text="M" x="-6.7" y="1" rotation="0" font="Liberation Sans,12,-1,5,50,0,0,0,0,0,Regular" color="#000000"/>
+        <text text="3~" x="-6.2" y="13" rotation="0" font="Liberation Sans,8,-1,5,50,0,0,0,0,0,Regular" color="#000000"/>
+        <polygon x1="-20" y1="-30" x2="-20" y2="-20" x3="-14.14" y3="-14.14" closed="false" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black"/>
+        <line x1="0" y1="-30" x2="0" y2="-20" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <polygon x1="20" y1="-30" x2="20" y2="-20" x3="14.14" y3="-14.14" closed="false" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black"/>
+        <dynamic_text x="-22" y="-33" z="1" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{af78c5b5-f4c0-5ad4-86a4-22e4570725b2}" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular">
+            <text>U1</text>
+        </dynamic_text>
+        <dynamic_text x="-2" y="-33" z="2" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{600afc51-6eaa-5f46-8421-336ed91c1c39}" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular">
+            <text>V1</text>
+        </dynamic_text>
+        <dynamic_text x="18" y="-33" z="3" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{e1f5bf97-4a2c-5008-8f3e-b686ee85d14c}" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular">
+            <text>W1</text>
+        </dynamic_text>
+        <line x1="0" y1="20" x2="0" y2="30" end1="none" end2="none" length1="1.5" length2="1.5" style="line-style:normal;line-weight:normal;filling:none;color:black" antialias="false"/>
+        <dynamic_text x="-2" y="20" z="4" text_width="-1" Halignment="AlignLeft" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="UserText" uuid="{a46fd616-be20-5256-b474-0a135ae27bc9}" font="Liberation Sans,4,-1,5,50,0,0,0,0,0,Regular">
+            <text>PE</text>
+        </dynamic_text>
+        <dynamic_text x="-28" y="-19" z="5" text_width="-1" Halignment="AlignRight" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{01dec8e3-56bc-5c27-9b3f-153c7befe4bd}" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <dynamic_text x="-30" y="-4" z="6" text_width="-1" Halignment="AlignRight" Valignment="AlignTop" frame="false" rotation="0" keep_visual_rotation="false" text_from="ElementInfo" uuid="{31d38535-7b52-5ee2-bb07-59593a95dd47}" font="Liberation Sans,7,-1,5,50,0,0,0,0,0,Regular">
+            <text></text>
+            <info_name>function</info_name>
+        </dynamic_text>
+        <terminal uuid="{a3b92242-a5be-5078-8a9b-7a57e0cc08b7}" name="U1" x="-20" y="-30" orientation="n" type="Generic"/>
+        <terminal uuid="{ab868689-bb53-5a29-90aa-197248088750}" name="V1" x="0" y="-30" orientation="n" type="Generic"/>
+        <terminal uuid="{c39a6d5a-a0fd-5ddf-852b-29522d7578e8}" name="W1" x="20" y="-30" orientation="n" type="Generic"/>
+        <terminal uuid="{b3c0e727-2d29-5c8e-8275-929da35df5a8}" name="PE" x="0" y="30" orientation="s" type="Generic"/>
+    </description>
+</definition>
